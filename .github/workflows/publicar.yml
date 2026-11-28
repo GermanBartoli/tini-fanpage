@@ -26,3 +26,13 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: 3523de741e46113fc18e3e1dd118f1d2
+
+  comprobar-produccion:
+    name: Comprobar producción sin sesión
+    needs: publicar
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v7
+      - run: node scripts/comprobar-produccion.mjs
