@@ -1,6 +1,23 @@
-# TINI
+<p align="center"><img src="public/favicon.png" alt="TINI" width="104" /></p>
 
-Fanpage independiente con un tablero público de fotos y enlaces. [Abrir la página](https://tini-fanpage.bartoligerman497.workers.dev/).
+<h1 align="center">TINI</h1>
+
+<p align="center"><strong>Recorré las fotos, los enlaces y los videoclips de TINI en su fanpage independiente.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/GermanBartoli/tini-fanpage/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/tini-fanpage?label=versión&amp;style=flat-square&amp;color=9a405a" alt="Última versión publicada" /></a>
+  <img src="https://img.shields.io/badge/Proyecto-Cloudflare%20D1-9a405a?style=flat-square" alt="Proyecto · Cloudflare D1" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Tablero%20de%20fotos-9a405a?style=flat-square" alt="Función · Tablero de fotos" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Videoclips-9a405a?style=flat-square" alt="Función · Videoclips" />
+</p>
+
+<p align="center">
+  <a href="https://tini-fanpage.bartoligerman497.workers.dev/">Abrir el sitio</a> ·
+  <a href="#usar-el-tablero">Usar el tablero</a> ·
+  <a href="#datos-y-publicación">Datos y publicación</a>
+</p>
+
+![TINI](public/portada.jpg)
 
 ## Usar el tablero
 
