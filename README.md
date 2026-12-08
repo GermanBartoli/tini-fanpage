@@ -5,7 +5,7 @@
 <p align="center"><strong>Recorré las fotos, los enlaces y los videoclips de TINI en su fanpage independiente.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/GermanBartoli/tini-fanpage/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/tini-fanpage?label=versión&amp;style=flat-square&amp;color=9a405a" alt="Última versión publicada" /></a>
+  <a href="https://github.com/GermanBartoli/tini-fanpage/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/tini-fanpage?label=versi%C3%B3n&amp;style=flat-square&amp;color=9a405a" alt="Última versión publicada" /></a>
   <img src="https://img.shields.io/badge/Proyecto-Cloudflare%20D1-9a405a?style=flat-square" alt="Proyecto · Cloudflare D1" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Tablero%20de%20fotos-9a405a?style=flat-square" alt="Función · Tablero de fotos" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Videoclips-9a405a?style=flat-square" alt="Función · Videoclips" />
